@@ -31,6 +31,7 @@ window.TR_PANEL_DATA = {
                    competent-authority advisory OR one of your own blog posts.
                    If filled, a "Read more →" link appears on that entry.        */
   updates: [
+    {date:"17 Nov 2026", authority:"Cayman DITC", headline:"Updated CRS registration requirements and DITC Portal forms: every PPoC completes the new User Details Form by 31 January 2027, with a physical address in the Cayman Islands. Entities that became FIs in 2026 register, and already-registered 2025 FIs file an FI Change Form, by the same date. The Portal stays closed to CRS XML submissions until XML Schema v3.0 functionality is available.", url:"https://www.ditc.ky/wp-content/uploads/Industry-Advisory-Updated-CRS-Registration-Requirements-and-DITC-Portal-Forms.pdf"},
     {date:"17 Jun 2026", authority:"Cayman DITC", headline:"CRS and ES updates: the DITC Portal will close to CRS XML submissions in early August 2026 for the move to XML Schema v3.0 (the 31 July 2026 filing deadline is unchanged), and the DITC will stop sending ES courtesy reminder emails from ESN Year 2025.", url:"https://www.ditc.ky/wp-content/uploads/Common-Reporting-Standard-and-Economic-Substance-Updates.pdf"},
     {date:"31 Mar 2026", authority:"Cayman DITC", headline:"CRS Participating and Reportable Jurisdictions lists gazetted, and the 2026 reporting deadlines confirmed for the 2025 year: notification 30 April, CRS/FATCA reporting 31 July, CRS Compliance Form 15 September.", url:"https://www.ditc.ky/press/crs-jurisdictions-lists-and-2026-reporting-deadlines/"},
     {date:"25 Mar 2026", authority:"Cayman DITC", headline:"CARF registration deadline extended: Cayman RCASPs now have until 31 January 2027 to register the required information on the DITC Portal, pending portal functionality becoming available.", url:"https://www.ditc.ky/wp-content/uploads/Deadline_Extended_for_Registration_Under_Crypto-Asset_Reporting_Framework.pdf"},
@@ -47,8 +48,7 @@ window.TR_PANEL_DATA = {
   documents: [
     {type:"link", title:"Cayman DITC", desc:"Official portal, industry advisories and updates.", url:"https://www.ditc.ky"},
     {type:"link", title:"BVI ITA — BVIFARS", desc:"BVI International Tax Authority reporting portal.", url:"https://bviita.vg"},
-    {type:"link", title:"OECD — Automatic Exchange of Information", desc:"CRS standard, schema and implementation guidance. (Verify link before publishing.)", url:"https://www.oecd.org/tax/automatic-exchange/"},
-    {type:"download", title:"[Example] CRS reporting checklist", desc:"Replace with a guide you host. Delete this entry if not needed yet.", url:"#"}
+    {type:"link", title:"OECD — AEOI Implementation Portal", desc:"CRS implementation details by jurisdiction, including Tax Identification Numbers and tax residency rules.", url:"https://www.oecd.org/en/networks/global-forum-tax-transparency/resources/aeoi-implementation-portal.html"}
 
     /* --- to add a document, copy a line above, paste it as a new line,
        change the values, and add a comma after the line now above it. --- */
