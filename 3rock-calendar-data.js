@@ -14,13 +14,15 @@
    competent authority's own site and (b) recording that under "sources"
    with today's date. See the maintenance guide for the sourcing protocol.
 
-   Data verified 23 June 2026.
+   Data verified 8 December 2026.
+   Cayman rows only. BVI rows were removed on 8 December 2026 until each
+   date has a source link; they are in this file's GitHub history.
    ========================================================================== */
 
 window.TR_CALENDAR_DATA = {
 
   meta: {
-    lastReviewed: "23 June 2026"
+    lastReviewed: "8 December 2026"
   },
 
   /* --------------------------------------------------------------------------
@@ -29,8 +31,9 @@ window.TR_CALENDAR_DATA = {
      stamped on every card that uses this source, so update it when you re-check.
      -------------------------------------------------------------------------- */
   sources: {
-    ditc:   { name: "Cayman DITC",        url: "https://www.ditc.ky",          verified: "23 Jun 2026" },
-    bviita: { name: "BVI ITA (BVIFARS)",  url: "https://bviita.vg/bvifars/",   verified: "23 Jun 2026" }
+    ditc:        { name: "Cayman DITC", url: "https://www.ditc.ky", verified: "8 Dec 2026" },
+    ditc_nov26:  { name: "Cayman DITC, Industry Advisory 17 Nov 2026", url: "https://www.ditc.ky/wp-content/uploads/Industry-Advisory-Updated-CRS-Registration-Requirements-and-DITC-Portal-Forms.pdf", verified: "8 Dec 2026" },
+    ditc_carf:   { name: "Cayman DITC, Industry Advisory 25 Mar 2026", url: "https://www.ditc.ky/wp-content/uploads/Deadline_Extended_for_Registration_Under_Crypto-Asset_Reporting_Framework.pdf", verified: "8 Dec 2026" }
     /* TO ADD A SOURCE, copy a line above. Example:
        bahamas: { name: "Bahamas Competent Authority", url: "https://taxreporting.finance.gov.bs", verified: "1 Jul 2026" }
     */
@@ -42,10 +45,10 @@ window.TR_CALENDAR_DATA = {
      Add a line and a new filter button appears automatically.
      -------------------------------------------------------------------------- */
   jurisdictions: {
-    cayman: "Cayman",
-    bvi:    "BVI"
-    /* TO ADD A JURISDICTION, add a line, e.g.:  bahamas: "Bahamas"
-       Then add that jurisdiction's deadlines below using  jur: "bahamas". */
+    cayman: "Cayman"
+    /* TO ADD A JURISDICTION, add a comma after the line above, then a line,
+       e.g.:  bvi: "BVI"
+       Then add that jurisdiction's deadlines below using  jur: "bvi". */
   },
 
   /* --------------------------------------------------------------------------
@@ -72,59 +75,28 @@ window.TR_CALENDAR_DATA = {
   deadlines: [
 
     /* ---------- CAYMAN ---------- */
-    { jur:"cayman", regime:"FATCA / CRS", source:"ditc", annual:true, mon:4, day:30,
-      title:"FATCA & CRS registration (TIA enrolment)",
-      applies:"FIs that became reporting FIs in the prior year (transitional). New FIs from 2026 register by 31 Jan of the following year." },
+    { jur:"cayman", regime:"CRS", source:"ditc_nov26", annual:false, y:2027, mon:1, day:31,
+      title:"Cayman Islands PPoC notified; PPoC User Details Form",
+      applies:"Every Cayman Financial Institution other than an exempted body. Every PPoC, existing or new, completes the User Details Form with a physical address in the Cayman Islands.",
+      note:"Authorising Persons are asked to confirm their contact details on the same form by this date." },
 
-    { jur:"cayman", regime:"FATCA / CRS", source:"ditc", annual:false, y:2026, mon:7, day:31,
-      title:"FATCA & CRS annual reporting — 2025 reporting year",
-      applies:"All Cayman reporting FIs. Submit returns via the DITC Portal." },
+    { jur:"cayman", regime:"FATCA / CRS", source:"ditc_nov26", annual:false, y:2027, mon:1, day:31,
+      title:"FI registration (2026 FIs); FI Change Form (2025 FIs)",
+      applies:"Entities that became Financial Institutions in 2026 register on the updated CRS & FATCA Registration Form. Entities that became Financial Institutions in 2025 and are already registered file an FI Change Form with the new information." },
 
-    { jur:"cayman", regime:"CRS", source:"ditc", annual:false, y:2026, mon:9, day:15,
-      title:"CRS Compliance Form — 2025 reporting year",
-      applies:"All Cayman reporting FIs.",
-      note:"From the 2026 reporting year (filed 2027) this moves to 30 June.",
-      tagChanged:true },
-
-    { jur:"cayman", regime:"CRS / CARF", source:"ditc", annual:false, y:2027, mon:1, day:31,
-      title:"Cayman-resident PPOC & registration items in place",
-      applies:"Existing reporting FIs — transitional deadline to record a Cayman-resident Principal Point of Contact and certain registration items." },
+    { jur:"cayman", regime:"CARF", source:"ditc_carf", annual:false, y:2027, mon:1, day:31,
+      title:"CARF registration",
+      applies:"Cayman Reporting Crypto-Asset Service Providers register the required information on the DITC Portal." },
 
     { jur:"cayman", regime:"CRS", source:"ditc", annual:false, y:2027, mon:6, day:30,
-      title:"CRS Return & CRS Compliance Form — 2026 reporting year",
-      applies:"All Cayman reporting FIs. New consolidated CRS deadline.",
-      note:"NEW from 2027: CRS Return and Compliance Form both move forward to 30 June (was 31 July / 15 Sept).",
+      title:"CRS return, Filing Declaration and Compliance Form — 2026 reporting year",
+      applies:"All Cayman Reporting Financial Institutions.",
+      note:"New from 2027: the CRS return and the Compliance Form are both due 30 June (previously 31 July and 15 September).",
       tagNew:true },
 
     { jur:"cayman", regime:"FATCA", source:"ditc", annual:false, y:2027, mon:7, day:31,
       title:"FATCA annual reporting — 2026 reporting year",
-      applies:"All Cayman reporting FIs. FATCA stays at 31 July (no change)." },
-
-    /* ---------- BVI ---------- */
-    { jur:"bvi", regime:"CRS", source:"bviita", annual:true, mon:4, day:30,
-      title:"CRS enrolment / notification",
-      applies:"New reporting FIs — enrol and notify via BVIFARS." },
-
-    { jur:"bvi", regime:"FATCA", source:"bviita", annual:true, mon:5, day:31,
-      title:"FATCA annual reporting",
-      applies:"All BVI reporting FIs — submit via BVIFARS." },
-
-    { jur:"bvi", regime:"CRS", source:"bviita", annual:true, mon:5, day:31,
-      title:"CRS annual reporting",
-      applies:"All BVI reporting FIs — submit via BVIFARS. NIL returns required where there are no reportable accounts." },
-
-    { jur:"bvi", regime:"FATCA / CRS", source:"bviita", annual:true, mon:6, day:1,
-      title:"BVIFARS annual fee — US$185 per entity",
-      applies:"All entities enrolled for FATCA, CRS or CbC. Required to maintain portal access." },
-
-    { jur:"bvi", regime:"CRS", source:"bviita", annual:true, mon:9, day:30,
-      title:"CRS Additional Information Form (RFI / NRFI)",
-      applies:"All BVI FIs — due within nine months of the financial period end (30 Sept for a 31 Dec year-end)." },
-
-    { jur:"bvi", regime:"FATCA", source:"bviita", verify:true,
-      title:"FATCA enrolment / notification",
-      applies:"New reporting FIs.",
-      note:"Date not yet confirmed against the BVI ITA directly — verify with the competent authority before relying on it." }
+      applies:"All Cayman Reporting Financial Institutions. FATCA stays at 31 July." }
 
     /* ============================================================
        TO ADD A NEW JURISDICTION (example: Bahamas)
