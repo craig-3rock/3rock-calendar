@@ -14,7 +14,8 @@
    competent authority's own site and (b) recording that under "sources"
    with today's date. See the maintenance guide for the sourcing protocol.
 
-   Data verified 8 December 2026.
+   Data verified 8 December 2026. The 17 Nov 2026 Industry Advisory was
+   re-checked on 22 December 2026.
    Cayman rows only. BVI rows were removed on 8 December 2026 until each
    date has a source link; they are in this file's GitHub history.
    ========================================================================== */
@@ -32,7 +33,7 @@ window.TR_CALENDAR_DATA = {
      -------------------------------------------------------------------------- */
   sources: {
     ditc:        { name: "Cayman DITC", url: "https://www.ditc.ky", verified: "8 Dec 2026" },
-    ditc_nov26:  { name: "Cayman DITC, Industry Advisory 17 Nov 2026", url: "https://www.ditc.ky/wp-content/uploads/Industry-Advisory-Updated-CRS-Registration-Requirements-and-DITC-Portal-Forms.pdf", verified: "8 Dec 2026" },
+    ditc_nov26:  { name: "Cayman DITC, Industry Advisory 17 Nov 2026", url: "https://www.ditc.ky/wp-content/uploads/Industry-Advisory-Updated-CRS-Registration-Requirements-and-DITC-Portal-Forms.pdf", verified: "22 Dec 2026" },
     ditc_carf:   { name: "Cayman DITC, Industry Advisory 25 Mar 2026", url: "https://www.ditc.ky/wp-content/uploads/Deadline_Extended_for_Registration_Under_Crypto-Asset_Reporting_Framework.pdf", verified: "8 Dec 2026" }
     /* TO ADD A SOURCE, copy a line above. Example:
        bahamas: { name: "Bahamas Competent Authority", url: "https://taxreporting.finance.gov.bs", verified: "1 Jul 2026" }
@@ -45,7 +46,7 @@ window.TR_CALENDAR_DATA = {
      Add a line and a new filter button appears automatically.
      -------------------------------------------------------------------------- */
   jurisdictions: {
-    cayman: "Cayman"
+    cayman: "Cayman Islands"
     /* TO ADD A JURISDICTION, add a comma after the line above, then a line,
        e.g.:  bvi: "BVI"
        Then add that jurisdiction's deadlines below using  jur: "bvi". */
